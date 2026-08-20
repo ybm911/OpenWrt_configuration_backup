@@ -1,6 +1,8 @@
+
+
 # OpenWrt configuration backup
 
-OpenWrt 自动下载设置备份（不是系统备份），并清理30天前下载的备份
+OpenWrt 自动下载设置备份（不是系统备份），并清理60天前下载的备份
 
 ![OpenWrt](https://cdn.jsdelivr.net/gh/ybm911/blog_picture/img/20210226104230.png)
 
